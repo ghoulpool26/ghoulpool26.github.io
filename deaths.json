@@ -41,7 +41,21 @@
       "date": "2026-10-28",
       "source_name": "Rolling Stone, CBS News",
       "source_url": "https://www.rollingstone.com/tv-movies/tv-movie-news/patrick-stewart-star-trek-actor-dead-1235141000/"
+    },
+    {
+      "name": "Michael Caine",
+      "year": 2026,
+      "date": "2026-12-01",
+      "source_name": "NBC News",
+      "source_url": "https://www.nbcnews.com/pop-culture/pop-culture-news/michael-caine-oscar-winning-actor-alfie-batman-dies-rcna260657"
+    },
+    {
+      "name": "Warren Buffett",
+      "year": 2026,
+      "date": "2026-12-01",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
     }
   ],
-  "updated": "2026-11-30T20:38:31.776Z"
+  "updated": "2026-12-02T05:12:23.938Z"
 }
